@@ -34,15 +34,6 @@ Seoul, South Korea
 
 ---
 
-## Selected Open-Source & Personal Projects
-
-- **[CP-Explainer](https://github.com/JJEliPark/cp-explainer)** — `FastAPI` · `NetworkX` · `React` · `TypeScript` · `Sigma.js` · `Plotly` · `Cloud Run`  
-  12+ 네트워크 포맷과 9종 Core-Periphery 알고리즘을 브라우저에서 바로 비교·해석하는 풀스택 시각화 도구
-- **[recruit_crawler](https://github.com/JJEliPark/recruit_crawler)** — `Python` · `httpx` · `Pydantic v2` · `SQLite` · `pytest` · `GitHub Actions`  
-  `robots.txt`(RFC 9309 fail-closed)·속도 제한을 HTTP 계층에 강제하고 오프라인 샌드박스로 재현 검증하는 Compliance-first 채용 메타데이터 수집 프레임워크 ([한국어](https://github.com/JJEliPark/recruit_crawler/blob/main/README.md) · [English](https://github.com/JJEliPark/recruit_crawler/blob/main/README.en.md))
-
----
-
 ## Technical Stack
 
 | Category | Core | Working Knowledge |
